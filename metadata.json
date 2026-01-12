@@ -1,0 +1,9 @@
+{
+  "name": "RT Journal",
+  "description": "An AI-powered mindful journaling experience that uses Gemini to reflect on your day, analyze your mood, and visualize your memories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
